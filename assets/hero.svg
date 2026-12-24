@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Founder Fit Steroid">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#84cc16"/></linearGradient></defs>
+<rect width="1280" height="640" fill="url(#g)"/>
+<circle cx="1080" cy="120" r="220" fill="rgba(255,255,255,0.14)"/><circle cx="1180" cy="520" r="160" fill="rgba(0,0,0,0.15)"/>
+<text x="80" y="200" font-family="system-ui,sans-serif" font-size="34" font-weight="700" fill="rgba(255,255,255,0.85)">ALIGN → ROLES → VESTING SCENARIOS</text>
+<text x="80" y="300" font-family="system-ui,sans-serif" font-size="92" font-weight="800" fill="#ffffff">Founder Fit</text>
+<text x="80" y="395" font-family="system-ui,sans-serif" font-size="92" font-weight="800" fill="#ffffff">Steroid ⚖</text>
+<text x="80" y="480" font-family="system-ui,sans-serif" font-size="32" fill="rgba(255,255,255,0.92)">Free · MIT · Local-first · One file</text>
+</svg>
