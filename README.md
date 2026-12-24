@@ -14,7 +14,6 @@ Both founders score vision, risk, work style, money, commitment, decision speed,
 - ✅ One free file (`index.html`), no CDN, no build step, no sign-up
 - ✅ Local-first: autosaves to `localStorage`, export/import JSON
 - ✅ Sample data included, mobile-friendly, keyboard-accessible (labels, focus rings, aria-live results)
-- ✅ MIT licensed
 
 ## Try it
 1. Download this repo (or just `index.html`).
@@ -33,5 +32,3 @@ node tests/test.js
 - Weights-to-equity is a scenario input, not a valuation or a recommended split.
 - Estimates for discussion and prioritisation, not financial advice.
 
-## License
-MIT — see [LICENSE](LICENSE). Free forever, use it commercially, fork it.
