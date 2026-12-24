@@ -2,7 +2,10 @@
 
 ![Founder Fit Steroid](assets/hero.svg)
 
-**The cofounder conversation, before it becomes a cofounder problem.**
+**Have the cofounder conversation before it becomes a cofounder problem.**
+
+> Proof: alignment gaps, roles, equity and vesting scenarios made explicit side by side. Educational only — equity still needs a lawyer.
+> **Try it: open `index.html`, answer separately, compare the gaps.**
 
 ## Problem
 Alignment questionnaire, role coverage check, and equity/vesting scenario simulator. Free, local-first — and explicitly not legal advice.
@@ -31,4 +34,3 @@ node tests/test.js
 - A questionnaire score cannot predict whether people will work well together; it only surfaces topics to discuss.
 - Weights-to-equity is a scenario input, not a valuation or a recommended split.
 - Estimates for discussion and prioritisation, not financial advice.
-
